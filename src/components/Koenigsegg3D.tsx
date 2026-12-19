@@ -1,5 +1,3 @@
-import React from 'react';
-
 export function Koenigsegg3D() {
   return (
     <section id="model-section" className="relative h-[100vh] w-full overflow-hidden bg-[#0f0f1a]">

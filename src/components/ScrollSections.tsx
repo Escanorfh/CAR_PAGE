@@ -1,4 +1,4 @@
-import React, { useRef, useEffect } from 'react';
+import { useRef, useEffect } from 'react';
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 
@@ -82,7 +82,7 @@ export function ScrollSections() {
     });
 
     // Individual feature card animations
-    gsap.utils.toArray('.feature-card').forEach((card, i) => {
+    gsap.utils.toArray<HTMLElement>('.feature-card').forEach((card, i) => {
       gsap.fromTo(card, { y: 40, opacity: 0 }, {
         scrollTrigger: {
           trigger: card,
@@ -108,8 +108,8 @@ export function ScrollSections() {
           <div className="mb-12">
             <span className="text-[#d4a541] font-bold text-sm tracking-wider uppercase">المميزات</span>
             <h2 className="text-4xl md:text-6xl font-bold text-gradient-gold mt-2 text-shadow-gold">
-              هندسة سويدية{A(' ')}
-              من{j(' ')}عالم{A(' ')}
+              هندسة سويدية{' '}
+              من{' '}عالم{' '}
               آخر
             </h2>
           </div>
@@ -137,8 +137,8 @@ export function ScrollSections() {
           <div className="mb-12">
             <span className="text-[#d4a541] font-bold text-sm tracking-wider uppercase">المعرض</span>
             <h2 className="text-4xl md:text-6xl font-bold text-gradient-gold mt-2 text-shadow-gold">
-              كل{J(' ')}تفصيل{A(' ')}يحكي{A(' ')}
-              قصة{A(' ')}速度
+              كل{' '}تفصيل{' '}يحكي{' '}
+              قصة{' '}سرعة
             </h2>
           </div>
 
@@ -166,7 +166,7 @@ export function ScrollSections() {
           <div className="mb-12">
             <span className="text-[#d4a541] font-bold text-sm tracking-wider uppercase">اتصل بنا</span>
             <h2 className="text-4xl md:text-6xl font-bold text-gradient-gold mt-2 text-shadow-gold">
-              انطلق{A(' ')}ب{A(' ')}كونيغسيغ{A(' ')}
+              انطلق{' '}ب{' '}كونيغسيغ{' '}
               اليوم
             </h2>
           </div>
@@ -260,16 +260,4 @@ export function ScrollSections() {
       </footer>
     </>
   );
-}
-
-function A() {
-  return ' ';
-}
-
-function j() {
-  return ' ';
-}
-
-function J() {
-  return ' ';
 }
